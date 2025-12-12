@@ -1,0 +1,30 @@
+/* Custom scrollbar for webkit */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #221910;
+    /* background-dark */
+}
+
+::-webkit-scrollbar-thumb {
+    background: #483623;
+    /* border-dark */
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ee8c2b;
+    /* primary */
+}
+
+
+/* Hide spin buttons on number input fields */
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}

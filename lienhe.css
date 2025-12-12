@@ -1,0 +1,16 @@
+/* Custom CSS */
+
+/* Thiết lập font-variation-settings cho Material Symbols Outlined */
+.body nav a{
+    text-align: center;
+}
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 1,
+        /* Đảm bảo icon được tô đầy (filled) */
+        'wght' 400,
+        /* Độ dày font (weight) */
+        'GRAD' 0,
+        /* Độ dốc (gradient) */
+        'opsz' 24;
+    /* Kích thước quang học (optical size) */
+}

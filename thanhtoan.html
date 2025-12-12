@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Thanh toán - Cafe Night</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <link rel="stylesheet" href="thanhtoan.css">
+
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221a11",
+                        "surface-dark": "#2c2217",
+                        "input-bg": "#332619",
+                        "border-color": "#674d32",
+                        "text-muted": "#c9ad92",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display min-h-screen flex flex-col antialiased selection:bg-primary selection:text-white">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[#483623] px-6 lg:px-10 py-4 bg-[#221a11] sticky top-0 z-50">
+    <div class="flex items-center gap-4 text-white">
+        <a href="index.html" class="size-8 text-primary">
+            <span class="material-symbols-outlined text-3xl">local_cafe</span>
+        </a>
+        <a href="index.html"><h2 class="text-white text-xl font-bold leading-tight tracking-[-0.015em]">Cafe Night</h2></a>
+    </div>
+    <div class="flex items-center gap-3">
+        <div class="hidden md:flex items-center gap-2 text-text-muted text-sm font-medium bg-[#332619] px-3 py-1.5 rounded-full border border-border-color">
+            <span class="material-symbols-outlined text-[18px]">lock</span>
+            Thanh toán bảo mật
+        </div>
+        <div class="size-10 rounded-full bg-[#332619] border border-border-color flex items-center justify-center overflow-hidden">
+            <img alt="Avatar" class="w-full h-full object-cover" data-alt="User profile avatar placeholder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAnPWI998qyJt43Bjt8u8LtNRrFyH27YPVETvPhAgHpPuUyU3gELBTeCE9q3oXq_OQlpO98ZwBS_ycdWzzLhiNevdHktGxX28rLIZ2Jv90RpPEMo-SnONrj91eODDLGrCG4OeoJKpF4fqG68Zu64OTxhfm1I2IVFmw5bzlqURz1wCyv3SQAeW8_QaRoTCbft9YSrpOlLBwfjw_20MEQlcCibHHaLkqjLZZgY5BSGyYsOZZkYhoTF0HKbhp_uaSHeWNO8UFKDd-2eQQ"/>
+        </div>
+    </div>
+</header>
+<main class="flex-grow w-full px-4 md:px-8 lg:px-20 py-8 max-w-[1440px] mx-auto">
+    <div class="flex flex-wrap items-center gap-2 mb-8 text-sm md:text-base">
+        <a class="text-text-muted hover:text-primary transition-colors font-medium flex items-center gap-1" href="giohang.html">
+            <span class="material-symbols-outlined text-[18px]">shopping_cart</span> Giỏ hàng
+        </a>
+        <span class="material-symbols-outlined text-text-muted text-[16px]">chevron_right</span>
+        <span class="text-white font-bold flex items-center gap-1">
+            <span class="material-symbols-outlined text-[18px] text-primary">credit_card</span> Thanh toán
+        </span>
+        <span class="material-symbols-outlined text-text-muted text-[16px]">chevron_right</span>
+        <span class="text-text-muted font-medium">Hoàn tất</span>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <div class="lg:col-span-7 xl:col-span-8 space-y-10">
+            <section>
+                <div class="flex items-center gap-3 mb-6 pb-4 border-b border-[#483623]">
+                    <div class="size-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">1</div>
+                    <h2 class="text-white text-xl md:text-2xl font-bold">Thông tin giao hàng</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <label class="flex flex-col flex-1">
+                        <span class="text-white text-sm font-medium pb-2">Họ và tên</span>
+                        <div class="relative">
+                            <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-text-muted">person</span>
+                            <input class="form-input w-full rounded-xl text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-color bg-input-bg focus:border-primary h-12 pl-11 pr-4 placeholder:text-text-muted/60 text-base" placeholder="Nguyễn Văn A" id="input-full-name"/>
+                        </div>
+                    </label>
+                    <label class="flex flex-col flex-1">
+                        <span class="text-white text-sm font-medium pb-2">Số điện thoại</span>
+                        <div class="relative">
+                            <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-text-muted">call</span>
+                            <input class="form-input w-full rounded-xl text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-color bg-input-bg focus:border-primary h-12 pl-11 pr-4 placeholder:text-text-muted/60 text-base" placeholder="0901234567" type="tel" id="input-phone"/>
+                        </div>
+                    </label>
+                    <label class="flex flex-col md:col-span-2">
+                        <span class="text-white text-sm font-medium pb-2">Địa chỉ nhận hàng</span>
+                        <div class="relative">
+                            <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-text-muted">location_on</span>
+                            <input class="form-input w-full rounded-xl text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-color bg-input-bg focus:border-primary h-12 pl-11 pr-4 placeholder:text-text-muted/60 text-base" placeholder="Số nhà, tên đường, phường/xã, quận/huyện..." id="input-address"/>
+                        </div>
+                    </label>
+                    <label class="flex flex-col md:col-span-2">
+                        <span class="text-white text-sm font-medium pb-2">Ghi chú cho quán (Tùy chọn)</span>
+                        <textarea class="form-textarea w-full rounded-xl text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-border-color bg-input-bg focus:border-primary min-h-[100px] p-4 placeholder:text-text-muted/60 text-base resize-y" placeholder="Ví dụ: Ít đường, nhiều đá, giao tại sảnh..." id="input-note"></textarea>
+                    </label>
+                </div>
+            </section>
+            <section>
+                <div class="flex items-center gap-3 mb-6 pb-4 border-b border-[#483623]">
+                    <div class="size-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">2</div>
+                    <h2 class="text-white text-xl md:text-2xl font-bold">Phương thức thanh toán</h2>
+                </div>
+                <div class="space-y-4">
+                    <label class="relative flex items-center p-4 rounded-xl border border-border-color bg-surface-dark cursor-pointer transition-all hover:border-primary/50 group has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+                        <input checked="" class="peer sr-only" name="payment_method" type="radio" value="cod"/>
+                        <div class="flex items-center justify-center size-5 rounded-full border border-text-muted peer-checked:border-primary peer-checked:bg-primary mr-4">
+                            <span class="material-symbols-outlined text-white text-[14px] opacity-0 peer-checked:opacity-100">check</span>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-white text-lg"></span>
+                                <span class="material-symbols-outlined text-primary text-3xl">payments</span>
+                            </div>
+                            <p class="text-text-muted text-sm mt-1">Thanh toán trực tiếp cho shipper khi nhận món.</p>
+                        </div>
+                    </label>
+                    <label class="relative flex items-center p-4 rounded-xl border border-border-color bg-surface-dark cursor-pointer transition-all hover:border-primary/50 group has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+                        <input class="peer sr-only" name="payment_method" type="radio" value="ewallet"/>
+                        <div class="flex items-center justify-center size-5 rounded-full border border-text-muted peer-checked:border-primary peer-checked:bg-primary mr-4">
+                            <span class="material-symbols-outlined text-white text-[14px] opacity-0 peer-checked:opacity-100">check</span>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between">
+                                <span class="font-bold text-white text-lg">Ví điện tử MoMo / ZaloPay</span>
+                                <span class="material-symbols-outlined text-primary text-3xl">account_balance_wallet</span>
+                            </div>
+                            <p class="text-text-muted text-sm mt-1">Quét mã QR để thanh toán nhanh chóng.</p>
+                        </div>
+                    </label>
+                    <div class="relative rounded-xl border border-border-color bg-surface-dark overflow-hidden transition-all has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+                        <label class="flex items-center p-4 cursor-pointer w-full">
+                            <input class="peer sr-only" id="card-payment" name="payment_method" type="radio" value="card"/>
+                            <div class="flex items-center justify-center size-5 rounded-full border border-text-muted peer-checked:border-primary peer-checked:bg-primary mr-4">
+                                <span class="material-symbols-outlined text-white text-[14px] opacity-0 peer-checked:opacity-100">check</span>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center justify-between">
+                                    <span class="font-bold text-white text-lg">Thẻ quốc tế (Visa/Mastercard)</span>
+                                    <div class="flex gap-2">
+                                        <span class="material-symbols-outlined text-primary text-3xl">credit_card</span>
+                                    </div>
+                                </div>
+                                <p class="text-text-muted text-sm mt-1">Thanh toán an toàn qua cổng 1Pay.</p>
+                            </div>
+                        </label>
+                        <div class="hidden peer-checked:block px-4 pb-4 pl-12 pt-0 space-y-3">
+                            </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <div class="lg:col-span-5 xl:col-span-4 relative">
+            <div class="sticky top-24 rounded-2xl bg-surface-dark border border-border-color p-6 shadow-xl shadow-black/20">
+                <h3 class="text-white text-xl font-bold mb-6">Đơn hàng của bạn</h3>
+                <div class="space-y-4 mb-6 max-h-[300px] overflow-y-auto pr-2" id="order-item-list">
+                    <div id="empty-cart-message" class="bg-input-bg rounded-lg p-4 text-center text-text-muted text-sm font-medium border border-border-color">
+                        
+                    </div>
+                </div>
+                <div class="flex gap-2 mb-6">
+                    <input class="flex-1 rounded-lg bg-input-bg border border-border-color text-white px-3 py-2 text-sm focus:outline-none focus:border-primary placeholder:text-text-muted/50" placeholder="Nhập mã giảm giá" id="coupon-input"/>
+                    <button class="bg-[#483623] hover:bg-[#5a442c] text-white px-4 py-2 rounded-lg text-sm font-semibold transition-colors" id="apply-coupon-btn">Áp dụng</button>
+                </div>
+                <div class="h-px w-full bg-[#483623] mb-6"></div>
+                <div class="space-y-3 mb-6">
+                    <div class="flex justify-between text-text-muted text-sm">
+                        <span>Tạm tính</span>
+                        <span class="font-medium text-white" id="subtotal-amount">0₫</span>
+                    </div>
+                    <div class="flex justify-between text-text-muted text-sm">
+                        <span>Phí giao hàng</span>
+                        <span class="font-medium text-white" id="shipping-fee-display">15.000₫</span>
+                    </div>
+                    <div class="flex justify-between text-primary text-sm">
+                        <span>Giảm giá</span>
+                        <span class="font-medium" id="discount-amount">-0₫</span>
+                    </div>
+                </div>
+                <div class="h-px w-full bg-[#483623] mb-6"></div>
+                <div class="flex justify-between items-center mb-8">
+                    <span class="text-white font-bold text-lg">Tổng cộng</span>
+                    <span class="text-primary font-bold text-2xl" id="final-total-amount">15.000₫</span>
+                </div>
+                <a href="donhang.html" class="w-full bg-primary hover:bg-orange-600 text-white font-bold py-4 rounded-xl text-lg shadow-lg shadow-primary/20 transition-all active:scale-[0.98] flex items-center justify-center gap-2 group" id="checkout-btn">
+                    <span>Đặt hàng ngay</span>
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </a>
+                <p class="text-center text-text-muted/60 text-xs mt-4 flex items-center justify-center gap-1">
+                    <span class="material-symbols-outlined text-[14px]">verified_user</span>
+                    Thông tin của bạn được bảo mật tuyệt đối
+                </p>
+            </div>
+        </div>
+    </div>
+</main>
+<script src="thanhtoan.js"></script>
+</body>
+</html>

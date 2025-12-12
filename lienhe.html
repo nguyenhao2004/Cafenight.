@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Liên hệ - Cafe Night</title>
+    
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                        "surface-dark": "#2f2519",
+                        "border-dark": "#483623",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+    <link rel="stylesheet" href="lienhe.css">
+</head>
+
+<body class="bg-background-dark font-display text-white min-h-screen flex flex-col">
+
+    <header class="sticky top-0 z-50 bg-background-dark/95 backdrop-blur-lg border-b border-border-dark">
+        <div class="max-w-[1280px] mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+            
+            <div class="flex items-center gap-8">
+                <a class="flex items-center gap-2" href="index.html">
+                    <span class="material-symbols-outlined text-primary text-3xl">coffee</span>
+                    <span class="text-white font-black text-xl tracking-wider uppercase">Cafe Night</span>
+                </a>
+
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-white font-medium hover:text-primary transition-colors" href="index.html">Trang chủ</a>
+                    <a class="text-white/60 font-medium hover:text-primary transition-colors" href="#">Giới Thiệu</a>
+                    <a class="text-white/60 font-medium hover:text-primary transition-colors" href="#">Khuyến mãi</a>
+
+                </nav>
+            </div>
+
+           
+        </div>
+    </header>
+    
+    <main class="flex-grow">
+        <div class="max-w-[1280px] mx-auto px-6 lg:px-10 py-16 lg:py-24">
+            
+            <h1 class="text-4xl lg:text-5xl font-black text-white text-center mb-12">Liên Hệ Với Chúng Tôi</h1>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-20">
+                
+                <section class="lg:col-span-1 bg-surface-dark p-8 rounded-xl h-fit">
+                    <h2 class="text-2xl font-bold text-white mb-6">Thông Tin Quán</h2>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-primary text-2xl mt-1">location_on</span>
+                            <div>
+                                <h3 class="font-bold text-white">Địa chỉ</h3>
+                                <p class="text-white/80 text-sm">123 Đường Cà Phê, Quận 1, TP. Hồ Chí Minh</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-primary text-2xl mt-1">call</span>
+                            <div>
+                                <h3 class="font-bold text-white">Điện thoại</h3>
+                                <p class="text-white/80 text-sm">1900 123 456</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-primary text-2xl mt-1">mail</span>
+                            <div>
+                                <h3 class="font-bold text-white">Email</h3>
+                                <p class="text-white/80 text-sm">hello@cafenight.vn</p>
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-border-dark">
+                             <div class="flex items-start gap-4">
+                                <span class="material-symbols-outlined text-primary text-2xl mt-1">schedule</span>
+                                <div>
+                                    <h3 class="font-bold text-white">Giờ mở cửa</h3>
+                                    <p class="text-white/80 text-sm">Thứ 2 - Thứ 6: 08:00 - 23:00</p>
+                                    <p class="text-white/80 text-sm">Thứ 7 - CN: 08:00 - 02:00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="lg:col-span-2">
+                    <h2 class="text-3xl font-bold text-white mb-6">Gửi Tin Nhắn Cho Chúng Tôi</h2>
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-white mb-2">Họ và Tên</label>
+                            <input type="text" id="name" name="name" required
+                                class="w-full bg-surface-dark border border-border-dark rounded-lg py-3 px-4 text-white placeholder-white/50 focus:ring-primary focus:border-primary transition-colors">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-white mb-2">Địa chỉ Email</label>
+                            <input type="email" id="email" name="email" required
+                                class="w-full bg-surface-dark border border-border-dark rounded-lg py-3 px-4 text-white placeholder-white/50 focus:ring-primary focus:border-primary transition-colors">
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-white mb-2">Nội dung</label>
+                            <textarea id="message" name="message" rows="5" required
+                                class="w-full bg-surface-dark border border-border-dark rounded-lg py-3 px-4 text-white placeholder-white/50 focus:ring-primary focus:border-primary transition-colors resize-none"></textarea>
+                        </div>
+                        
+                        <button type="submit"
+                            class="w-full bg-primary hover:bg-primary/90 text-black font-bold py-3 rounded-lg text-lg shadow-lg shadow-primary/20 transition-all flex items-center justify-center gap-2">
+                            Gửi Liên Hệ
+                            <span class="material-symbols-outlined text-[20px]">send</span>
+                        </button>
+                    </form>
+                </section>
+                
+            </div>
+
+            <section class="mt-16">
+                <h2 class="text-3xl font-bold text-white text-center mb-6">Tìm Chúng Tôi Trên Bản Đồ</h2>
+                <div class="rounded-xl overflow-hidden shadow-2xl border-4 border-border-dark">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.380436400511!2d106.68112257501069!3d10.783289089369974!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f20600f1469%3A0xf60d268d879354e6!2sC%C3%A0%20Ph%C3%AA%20Trung%20Nguy%C3%AAn!5e0!3m2!1svi!2svn!4v1700000000000!5m2!1svi!2svn" 
+                        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="bg-surface-dark border-t border-border-dark px-6 lg:px-10 py-12">
+        <div class="max-w-[1280px] mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-10 border-b border-border-dark pb-8 mb-6">
+                
+                <div class="col-span-2 md:col-span-2 flex flex-col gap-6">
+                    <a class="flex items-center gap-2" href="../trang_chu/trangchu.html">
+                        <span class="material-symbols-outlined text-primary text-3xl">coffee</span>
+                        <span class="text-white font-black text-xl tracking-wider uppercase">Cafe Night</span>
+                    </a>
+                    <p class="text-white/60 text-sm max-w-sm">Tận hưởng không gian cà phê đêm yên tĩnh, nơi vị đắng và vị ngọt hòa quyện tạo nên trải nghiệm khó quên.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="text-white/60 hover:text-primary transition-colors">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                        </a>
+                        <a href="#" class="text-white/60 hover:text-primary transition-colors">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.19 12.01c-.08.06-2.61 1.7-2.61 1.7s-.34.2-1.7.2c-1.35 0-1.7-.2-1.7-.2s-2.54-1.64-2.61-1.7c-.12-.08-.12-.3-.02-.4l.1-.38c.07-.27.28-.4.5-.4h7.4c.22 0 .43.13.5.4l.1.38c.1.1.1.3-.02.4zM16 11H8c-.55 0-1-.45-1-1s.45-1 1-1h8c.55 0 1 .45 1 1s-.45 1-1 1z"/></svg>
+                        </a>
+                        <a href="#" class="text-white/60 hover:text-primary transition-colors">
+                            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.791-1.574 2.153-2.723-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.18 0-5.467 2.658-5.467 5.923 0 .465.053.916.142 1.342-4.547-.23-8.567-2.408-11.272-5.717-.473.817-.74 1.765-.74 2.766 0 1.932.98 3.63 2.473 4.63-.908-.028-1.766-.279-2.516-.694v.073c0 2.895 2.062 5.305 4.815 5.856-.498.136-1.025.207-1.567.207-.384 0-.756-.037-1.119-.107.766 2.404 2.987 4.148 5.614 4.195-2.046 1.621-4.63 2.593-7.404 2.593-.482 0-.957-.029-1.424-.083 2.632 1.688 5.753 2.66 9.06 2.66 10.198 0 15.77-8.156 15.77-15.163 0-.486-.011-.969-.033-1.451.913-.659 1.705-1.487 2.33-2.433z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-4">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider">Liên kết</h4>
+                    <a class="text-white/60 hover:text-primary text-sm transition-colors" href="../trang_chu/trangchu.html">Trang chủ</a>
+                    <a class="text-white/60 hover:text-primary text-sm transition-colors" href="#">Thực đơn</a>
+                    <a class="text-white/60 hover:text-primary text-sm transition-colors" href="#">Đặt bàn</a>
+                    <a class="text-white/60 hover:text-primary text-sm transition-colors" href="lienhe.html">Liên hệ</a>
+                    <a class="text-white/60 hover:text-primary text-sm transition-colors" href="#">Tuyển dụng</a>
+                </div>
+                
+                <div class="flex flex-col gap-4">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider">Hỗ trợ</h4>
+                    <a class="text-white/60 hover:text-primary text-sm transition-colors" href="#">FAQ</a>
+                    <a class="text-white/60 hover:text-primary text-sm transition-colors" href="#">Chính sách bảo mật</a>
+                    <a class="text-white/60 hover:text-primary text-sm transition-colors" href="#">Điều khoản</a>
+                </div>
+                
+                <div class="flex flex-col gap-4">
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider">Giờ mở cửa</h4>
+                    <p class="text-white/60 text-sm">Thứ 2 - Thứ 6: 08:00 - 23:00</p>
+                    <p class="text-white/60 text-sm">Thứ 7 - CN: 08:00 - 02:00</p>
+                </div>
+            </div>
+
+            <div class="border-t border-white/5 pt-4 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+                <p>© 2024 Cafe Night. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a class="hover:text-white transition-colors" href="#">Điều khoản sử dụng</a>
+                    <a class="hover:text-white transition-colors" href="#">Chính sách bảo mật</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="fixed inset-0 bg-background-dark/90 backdrop-blur-md z-[55] p-6 transition-transform transform translate-x-full md:hidden" id="mobile-menu-modal">
+        <div class="flex justify-between items-center h-14">
+            <a class="flex items-center gap-2" href="../trang_chu/trangchu.html">
+                <span class="material-symbols-outlined text-primary text-3xl">coffee</span>
+                <span class="text-white font-black text-xl tracking-wider uppercase">Cafe Night</span>
+            </a>
+            <button class="p-2 rounded-full hover:bg-surface-dark transition-colors" id="close-mobile-menu-btn">
+                <span class="material-symbols-outlined text-white/80 text-[20px]">close</span>
+            </button>
+        </div>
+        
+        <nav class="flex flex-col gap-6 mt-10">
+            <a class="text-white text-lg font-medium hover:text-primary transition-colors border-b border-border-dark pb-3" href="../trang_chu/trangchu.html">Trang chủ</a>
+            <a class="text-white/60 text-lg font-medium hover:text-primary transition-colors border-b border-border-dark pb-3" href="#">Thực đơn</a>
+            <a class="text-white/60 text-lg font-medium hover:text-primary transition-colors border-b border-border-dark pb-3" href="#">Đặt bàn</a>
+            <a class="text-primary text-lg font-medium transition-colors border-b border-border-dark pb-3" href="lienhe.html">Liên hệ</a>
+        </nav>
+    </div>
+
+    <script src="lienhe.js"></script> 
+</body>
+
+</html>

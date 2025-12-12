@@ -1,0 +1,44 @@
+/* assets/css/complete.css */
+
+/* Custom scrollbar for better aesthetic in dark mode */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #221a11; /* background-dark */
+}
+::-webkit-scrollbar-thumb {
+    background: #483623; /* border-dark */
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #ee8c2b; /* primary color */
+}
+ /* Tùy chỉnh cho bước tiến trình: Để khắc phục lỗi chồng chéo khi dùng absolute, 
+           ta đặt lại vị trí của đường kẻ dọc (progress line) bên trong section */
+        #status-steps-container {
+            position: relative;
+            padding-left: 20px; /* Tạo khoảng trống cho đường kẻ dọc */
+        }
+        #status-steps-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 15px; /* Vị trí của đường kẻ dọc */
+            width: 2px;
+            height: 100%;
+            background-color: var(--tw-border-color); /* Sử dụng biến Tailwind */
+            z-index: 10;
+        }
+        /* Đảm bảo nội dung các bước nằm trên đường kẻ */
+        .status-step {
+            position: relative;
+            z-index: 20;
+            padding-left: 20px; /* Thêm padding để nội dung căn chỉnh với đường kẻ */
+        }
+        .status-step .size-8 {
+            position: absolute;
+            left: -15px;
+            top: 0;
+            transform: translateX(-50%); /* Căn giữa biểu tượng trên đường kẻ */
+        }

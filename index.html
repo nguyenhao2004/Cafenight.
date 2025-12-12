@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Trang chủ Cafe Night</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                        "surface-dark": "#342a20",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <link href="trangchu.css" rel="stylesheet" />
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white min-h-screen flex flex-col font-display selection:bg-primary selection:text-white">
+    <header class="sticky top-0 z-50 w-full border-b border-white/10 bg-background-dark/95 backdrop-blur-md">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex h-16 items-center justify-between gap-4">
+                <div class="flex items-center gap-8">
+                    <a class="flex items-center gap-2 group" href="#">
+                        <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary text-white">
+                            <span class="material-symbols-outlined text-xl">local_cafe</span>
+                        </div>
+                        <h1 class="text-lg font-bold tracking-tight text-white group-hover:text-primary transition-colors">Cafe Night</h1>
+                    </a>
+                    <nav class="hidden md:flex items-center gap-6">
+                        <a class="text-sm font-medium text-primary" href="index.html">Trang chủ</a>
+                        <a class="text-sm font-medium text-gray-300 hover:text-primary transition-colors" href="lienhe.html">Liên lạc</a>
+                        <a class="text-sm font-medium text-gray-300 hover:text-primary transition-colors" href="#">Khuyến mãi</a>
+                        <a class="text-sm font-medium text-gray-300 hover:text-primary transition-colors" href="#">Giới thiệu</a>
+
+                    </nav>
+                </div>
+                <div class="hidden sm:flex flex-1 max-w-md">
+                    <div class="relative w-full">
+                        <div class="absolute inset-y-0 left-0 flex items-center pl-3 text-gray-400 pointer-events-none">
+                            <span class="material-symbols-outlined text-[20px]">search</span>
+                        </div>
+                        <input id="search-input" class="block w-full rounded-xl border-none bg-surface-dark py-2.5 pl-10 pr-4 text-sm text-white placeholder-gray-400 focus:ring-2 focus:ring-primary focus:bg-[#3e3226] transition-all" placeholder="Tìm món ăn hoặc đồ uống..." type="text" />
+                    </div>
+                </div>
+                <div class="flex items-center gap-3">
+                    <button id="mobile-search-btn" class="flex sm:hidden h-10 w-10 items-center justify-center rounded-xl hover:bg-white/10 text-white">
+                        <span class="material-symbols-outlined">search</span>
+                    </button>
+                    <a href="giohang.html" class="relative flex h-10 w-10 items-center justify-center rounded-xl bg-surface-dark text-white hover:bg-primary hover:text-white transition-all group" id="cart-button">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        <span id="cart-count" class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-red-500 text-[10px] font-bold text-white shadow-sm">0</span>
+                    </a>
+                    <button class="flex h-10 w-10 items-center justify-center rounded-xl bg-surface-dark text-white hover:bg-primary hover:text-white transition-all">
+                        <span class="material-symbols-outlined">account_circle</span>
+                    </button>
+                  
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="flex-grow">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+            <section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-8 relative h-[300px] sm:h-[400px] rounded-2xl overflow-hidden group shadow-lg shadow-black/20">
+                    <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Dark moody shot of artisanal coffee being poured" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAGoW9iFcvg1Z29SW8Skmhckyve7e1xXY6a-u1ItlIk8BNGT-DMFa6QXDpClPHsj3WirS2HmnsAZxhrj8koVh6oXYD-T7TlkfD88KGkDEv0VTWw6r2b3smUBcwohqfb6KxJ230y44SwJGdCmddLucEXKLMHudzZHxFJ3KVVF9IhFjpyrK9HtDDFrP2ecDmpuSJP_rIiQWYRBvehZLU44lRin7lv70wRAZu3eXzGlDYxhTTTNsf786ZcHzahwbyL1-bGrAwK91ImlArj");'></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+                    <div class="absolute bottom-0 left-0 p-6 sm:p-10 max-w-xl">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="bg-primary text-white text-xs font-bold px-2 py-1 rounded">BÁN CHẠY NHẤT</span>
+                            <span class="bg-white/20 backdrop-blur-md text-white text-xs font-bold px-2 py-1 rounded">MỚI</span>
+                        </div>
+                        <h2 class="text-3xl sm:text-5xl font-bold text-white mb-4 leading-tight">Cà phê trứng <br/>Hương vị Hà Nội</h2>
+                        <p class="text-gray-300 text-sm sm:text-base mb-6 line-clamp-2">Sự kết hợp hoàn hảo giữa vị đắng của cà phê Robusta và vị béo ngậy của lòng đỏ trứng đánh bông.</p>
+                        <a href="#" class="bg-primary hover:bg-primary/90 text-white font-bold py-3 px-8 rounded-xl transition-all transform active:scale-95 flex items-center gap-2 w-fit">
+                            Đặt ngay
+                            <span class="material-symbols-outlined text-lg">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="lg:col-span-4 flex flex-col gap-6 h-full">
+                    <div class="relative flex-1 rounded-2xl overflow-hidden min-h-[180px] group shadow-lg shadow-black/20">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Late night snack combo with fries and burger" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDf4l42EhgdGljWN2dSIgW2V4qgTeQ5_RYqNnIAz3sp-XSCVg9lFyWenuYA0Zvde2pTPUY9tthGxBFwfQ7ZH6BZkMQwi7PlerYiYUg5l1X4au5LWX3PR-0tsFh2frUjHJPkk0UrsLy76iaGHOef12SLb3hQ9mkKfip0h1n1fmrGSrqreZw5LXRPVWRs_n-HQOVz6xr6MubpaXG62oY-uahLy9PCbzm-4Zt82YcMlD15dNCsq8hw0EJ7AiiMARZu2Ompl5U7_FfLFTA6");'></div>
+                        <div class="absolute inset-0 bg-black/60 hover:bg-black/50 transition-colors"></div>
+                        <div class="absolute inset-0 p-6 flex flex-col justify-center items-start">
+                            <h3 class="text-xl font-bold text-white mb-1">Combo Đêm Khuya</h3>
+                            <p class="text-primary text-sm font-medium mb-3">Giảm 20% sau 22:00</p>
+                            <a class="text-white text-sm font-semibold underline decoration-primary underline-offset-4 hover:text-primary transition-colors" href="#">Xem chi tiết</a>
+                        </div>
+                    </div>
+                    <div class="relative flex-1 rounded-2xl overflow-hidden min-h-[180px] group shadow-lg shadow-black/20">
+                        <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Close up of a delicious cupcake" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBu2-h-IuGz-9S20OdGyNzfH2xIkTv9tK__oy_gkssfFsw00TcMjQTZITcR39l2IzA6swrLlvbVP89PSjtAlMXbdex1B3IA8XbOKkS7jZccj_8IqTZ_gz8lmceHZa6kj80jsTr-3eWwEOsTyUl3obee5VF4XItsw-481ZO0z5JYcw8NAebS8I8CqMFhT6A9qwJVDt4U2Kbmvkh99WFSjUzbrQFRHh0e9BzksYISvOmGKSdBZ3B9B28Zr1mi4fUpQeDFRln3U9fr6WMG");'></div>
+                        <div class="absolute inset-0 bg-black/60 hover:bg-black/50 transition-colors"></div>
+                        <div class="absolute inset-0 p-6 flex flex-col justify-center items-start">
+                            <h3 class="text-xl font-bold text-white mb-1">Thứ 3 Ngọt Ngào</h3>
+                            <p class="text-primary text-sm font-medium mb-3">Mua 1 Tặng 1 Bánh Ngọt</p>
+                            <a class="text-white text-sm font-semibold underline decoration-primary underline-offset-4 hover:text-primary transition-colors" href="#">Lấy mã ngay</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="py-4">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+                    <div>
+                        <h3 class="text-2xl font-bold text-white mb-1">Thực đơn hôm nay</h3>
+                        <p class="text-gray-400 text-sm">Khám phá những món ăn và đồ uống tuyệt vời nhất</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <button class="category-button bg-primary text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors shadow-lg shadow-primary/20" data-category="all">Tất cả</button>
+                        <button class="category-button bg-surface-dark hover:bg-[#3e3226] text-gray-300 hover:text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors" data-category="coffee">Cà phê</button>
+                        <button class="category-button bg-surface-dark hover:bg-[#3e3226] text-gray-300 hover:text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors" data-category="tea">Trà</button>
+                        <button class="category-button bg-surface-dark hover:bg-[#3e3226] text-gray-300 hover:text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors" data-category="pastry">Bánh ngọt</button>
+                        <button class="category-button bg-surface-dark hover:bg-[#3e3226] text-gray-300 hover:text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors" data-category="snack">Đồ ăn nhẹ</button>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+                    <a href="#" class="bg-surface-dark rounded-xl overflow-hidden group hover:ring-2 hover:ring-primary/50 transition-all duration-300 flex flex-col product-item" data-category="coffee">
+                        <div class="aspect-square bg-cover bg-center relative overflow-hidden" data-alt="Iced latte on a wooden table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCUQvY7i3w4AewJ7-77BhhbPPCUAXvWIRgfibkpxcAq1Iyq6F-BbSLsRFdDT6Qy3zS2XhkpnvLj_cqUL5YFwp52hCrAA_CjfIQEDsn_cCJreYtX_PcIp6g_bOHNF5Peg8A7Gqtwq3fNVSfiLdP8uk69B7sDbSWzO2JtQdZ_YWBLu1Uw5oTA8j_yt-2mpta_hxIWIpGjO4x2ZAT6jJKNM0soSGDgATOBebQFasvKA7D-mYO5MbQTmF2vhWbzjb3dgByahUirCt5rOmst");'>
+                            <button class="absolute top-3 right-3 bg-black/40 backdrop-blur-sm p-2 rounded-full text-white hover:bg-primary transition-colors opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 duration-300">
+                                <span class="material-symbols-outlined text-[20px]">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-4 flex flex-col flex-grow">
+                            <h4 class="text-white font-semibold text-base mb-1 truncate">Latte Đá Xay</h4>
+                            <div class="flex items-center gap-1 mb-3">
+                                <span class="material-symbols-outlined text-yellow-400 text-[14px] fill-current">star</span>
+                                <span class="text-xs text-gray-400">4.8 (120)</span>
+                            </div>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">45.000đ</span>
+                                <button class="add-to-cart-btn bg-[#483623] hover:bg-primary text-white p-2 rounded-lg transition-colors" data-product-id="P001" data-product-name="Latte Đá Xay" data-price="45000">
+                                    <span class="material-symbols-outlined text-[20px]">add</span>
+                                </button>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="bg-surface-dark rounded-xl overflow-hidden group hover:ring-2 hover:ring-primary/50 transition-all duration-300 flex flex-col product-item" data-category="pastry">
+                        <div class="aspect-square bg-cover bg-center relative overflow-hidden" data-alt="Fresh croissant on a plate" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB_9xhD6ITSLFgXfH-fTdEVsNo42vi8b6kjSk19XXXcKaqU3xU3W2faSj0hc2Ww6KijKkMNrakVe4q9Od_Pfd-a_sAWBHlFAD-Fvdlr59BvFAmBVov7AtFmi0tNuQ0zYEvdIQHZ3YV_gG0bWJJWBwVmIXtgGxrn9PAAx4i4c9CzDkdRouMnyxVp2z0We2wYvlU8D-y1T0HkfAc-dYd1vs8gqUrrBfJv9k_HTPCbrCcVzhMzZ5hGn6slammoHTOeDlxGYA4MyNyUlX9f");'>
+                            <button class="absolute top-3 right-3 bg-black/40 backdrop-blur-sm p-2 rounded-full text-white hover:bg-primary transition-colors opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 duration-300">
+                                <span class="material-symbols-outlined text-[20px]">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-4 flex flex-col flex-grow">
+                            <h4 class="text-white font-semibold text-base mb-1 truncate">Bánh Croissant</h4>
+                            <div class="flex items-center gap-1 mb-3">
+                                <span class="material-symbols-outlined text-yellow-400 text-[14px] fill-current">star</span>
+                                <span class="text-xs text-gray-400">4.9 (85)</span>
+                            </div>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">35.000đ</span>
+                                <button class="add-to-cart-btn bg-[#483623] hover:bg-primary text-white p-2 rounded-lg transition-colors" data-product-id="P002" data-product-name="Bánh Croissant" data-price="35000">
+                                    <span class="material-symbols-outlined text-[20px]">add</span>
+                                </button>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="bg-surface-dark rounded-xl overflow-hidden group hover:ring-2 hover:ring-primary/50 transition-all duration-300 flex flex-col product-item" data-category="coffee">
+                        <div class="aspect-square bg-cover bg-center relative overflow-hidden" data-alt="Espresso shot in a glass cup" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGtb6ix76xzZl6NWvFcw0HRGJgfxlSG4zL7PG4Iw1wsCxPtLP0fPk0FcKkvyJLdaPxyWC_7N63rbZPc2xSk-eVpe_4WYbOQv2Q6Y1RT7XbXFoLKZ_Uoo0xU0I9Q9ZYB_zqeAjgoxTTvASFCuhdklsD35LsFlEEu41mGN_zv61-2S7l6RqewTA4aX53n2ayEUPtISGLR87aGCk8YPSKdmsIV-Iwuj5UqYJiO6OKXUuewgJjEE0SyZJww6JMOUqqj3nNYGS98gBGHJvN");'>
+                            <button class="absolute top-3 right-3 bg-black/40 backdrop-blur-sm p-2 rounded-full text-white hover:bg-primary transition-colors opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 duration-300">
+                                <span class="material-symbols-outlined text-[20px]">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-4 flex flex-col flex-grow">
+                            <h4 class="text-white font-semibold text-base mb-1 truncate">Espresso Đậm Đà</h4>
+                            <div class="flex items-center gap-1 mb-3">
+                                <span class="material-symbols-outlined text-yellow-400 text-[14px] fill-current">star</span>
+                                <span class="text-xs text-gray-400">5.0 (200)</span>
+                            </div>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">40.000đ</span>
+                                <button class="add-to-cart-btn bg-[#483623] hover:bg-primary text-white p-2 rounded-lg transition-colors" data-product-id="P003" data-product-name="Espresso Đậm Đà" data-price="40000">
+                                    <span class="material-symbols-outlined text-[20px]">add</span>
+                                </button>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="bg-surface-dark rounded-xl overflow-hidden group hover:ring-2 hover:ring-primary/50 transition-all duration-300 flex flex-col product-item" data-category="tea">
+                        <div class="aspect-square bg-cover bg-center relative overflow-hidden" data-alt="Iced peach tea with mint" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZUE8XAW17SIDj7sjJQhqU6svewoTIrXa40MRrdWaRnzkHY5h1HJGmYP0s_he5sCZwuCt7FdgIEkJeIkvYlr3rRuW0d7vJcvnS2969hBuYzcYl_oqdQHIKkiNu4oGUWD6tZbt1IvMbAidKw5xq383tA45WBfBsvFtopg9Ohr1FyN5nkqXxq7i-qgQ6OVe6cc66haNRcTThjhIVo-HRIsAymHHfMFU9OsXMUbDtlVIKx4hKvX_2IVoV8HNYBAEZJk5ak0mRmyl2_sAg");'>
+                            <div class="absolute top-3 left-3 bg-red-500 text-white text-[10px] font-bold px-2 py-1 rounded">HOT</div>
+                            <button class="absolute top-3 right-3 bg-black/40 backdrop-blur-sm p-2 rounded-full text-white hover:bg-primary transition-colors opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 duration-300">
+                                <span class="material-symbols-outlined text-[20px]">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-4 flex flex-col flex-grow">
+                            <h4 class="text-white font-semibold text-base mb-1 truncate">Trà Đào Cam Sả</h4>
+                            <div class="flex items-center gap-1 mb-3">
+                                <span class="material-symbols-outlined text-yellow-400 text-[14px] fill-current">star</span>
+                                <span class="text-xs text-gray-400">4.7 (98)</span>
+                            </div>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">50.000đ</span>
+                                <button class="add-to-cart-btn bg-[#483623] hover:bg-primary text-white p-2 rounded-lg transition-colors" data-product-id="P004" data-product-name="Trà Đào Cam Sả" data-price="50000">
+                                    <span class="material-symbols-outlined text-[20px]">add</span>
+                                </button>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="bg-surface-dark rounded-xl overflow-hidden group hover:ring-2 hover:ring-primary/50 transition-all duration-300 flex flex-col product-item" data-category="pastry">
+                        <div class="aspect-square bg-cover bg-center relative overflow-hidden" data-alt="Tiramisu cake slice" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCtuBhQWzpetiI4AaCVbwvTZJRNr-dABf4L45WjGpQpkNY8c_FQxYvP5uifXLe05vaamMkRzQo3H_aj_jedzaZdtHR-b3Rq9IlMGpv1OatoTktQ18eJxahscK89yEOMzGC8A_CvXA5GmpqsdxvVwiy4nhfR5kRJ2zFvioG--77X-8EkbyWE8EvpDAa4-PAcH7EzBqdYX-vcCoOm77wE1qJedsvOo-VL4OcFBhmTbE2eR6LK_vCsA-HHNFcQA-JjgNGJv9Osy4hfyRMg");'>
+                            <button class="absolute top-3 right-3 bg-black/40 backdrop-blur-sm p-2 rounded-full text-white hover:bg-primary transition-colors opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 duration-300">
+                                <span class="material-symbols-outlined text-[20px]">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-4 flex flex-col flex-grow">
+                            <h4 class="text-white font-semibold text-base mb-1 truncate">Bánh Tiramisu</h4>
+                            <div class="flex items-center gap-1 mb-3">
+                                <span class="material-symbols-outlined text-yellow-400 text-[14px] fill-current">star</span>
+                                <span class="text-xs text-gray-400">4.9 (156)</span>
+                            </div>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">55.000đ</span>
+                                <button class="add-to-cart-btn bg-[#483623] hover:bg-primary text-white p-2 rounded-lg transition-colors" data-product-id="P005" data-product-name="Bánh Tiramisu" data-price="55000">
+                                    <span class="material-symbols-outlined text-[20px]">add</span>
+                                </button>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="bg-surface-dark rounded-xl overflow-hidden group hover:ring-2 hover:ring-primary/50 transition-all duration-300 flex flex-col product-item" data-category="snack">
+                        <div class="aspect-square bg-cover bg-center relative overflow-hidden" data-alt="Avocado smoothie in a glass" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAf79njUGAwVtvwWcbNQCBMaX1bFUFQ8N7Hsqz2Ny3_YAm2thmjzD4YXwN2AVjc9mwXwAHd2bmiH8pFHrGBmNcgJoE5qUB5pP5NNDc2pAz4FrdZKmP-xiRfN5SQIdwpkkyg6jDURsTrWZ8ahcf0TWPboRB6BjPo7Pxs3nF8KHclHvcKnqaVSuB9sKn0nh3EBVXAr5sqX4x0BhmVLJAiAp-9xgW-eauevhK6KQz2x2pjEFadhwvQaX_Z8ZtSkjjKjBrNFAeLTaOvVqiF");'>
+                            <button class="absolute top-3 right-3 bg-black/40 backdrop-blur-sm p-2 rounded-full text-white hover:bg-primary transition-colors opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 duration-300">
+                                <span class="material-symbols-outlined text-[20px]">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-4 flex flex-col flex-grow">
+                            <h4 class="text-white font-semibold text-base mb-1 truncate">Sinh tố Bơ</h4>
+                            <div class="flex items-center gap-1 mb-3">
+                                <span class="material-symbols-outlined text-yellow-400 text-[14px] fill-current">star</span>
+                                <span class="text-xs text-gray-400">4.6 (76)</span>
+                            </div>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">60.000đ</span>
+                                <button class="add-to-cart-btn bg-[#483623] hover:bg-primary text-white p-2 rounded-lg transition-colors" data-product-id="P006" data-product-name="Sinh tố Bơ" data-price="60000">
+                                    <span class="material-symbols-outlined text-[20px]">add</span>
+                                </button>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="bg-surface-dark rounded-xl overflow-hidden group hover:ring-2 hover:ring-primary/50 transition-all duration-300 flex flex-col product-item" data-category="coffee">
+                        <div class="aspect-square bg-cover bg-center relative overflow-hidden" data-alt="Milk coffee in a glass" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCvH6XHIYsGvaPHY8eUowfqCvYu5ish9TEB0K27XyxaWYcp5zNkaDMv1t7Jqd9kNcSBLIrocVXEkEZOkIRid2ptBKTjKZElV6-e5P0qw6QK9UfOGJcAmHNovhXKnJOEX35wKbtsvqeh5szsrW6YYmOXlhfuq7mlecuJK1iZTbZ1w4NgTHpMI64VPiU7HoneWFpbK_6qgoN6F5pmCiHs824u7n9NrV7cy7iSBmmI1HWNhDyUKC33ivjriW7D2XSl51D_iqdo1pSo_hk1");'>
+                            <button class="absolute top-3 right-3 bg-black/40 backdrop-blur-sm p-2 rounded-full text-white hover:bg-primary transition-colors opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 duration-300">
+                                <span class="material-symbols-outlined text-[20px]">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-4 flex flex-col flex-grow">
+                            <h4 class="text-white font-semibold text-base mb-1 truncate">Cà phê Sữa</h4>
+                            <div class="flex items-center gap-1 mb-3">
+                                <span class="material-symbols-outlined text-yellow-400 text-[14px] fill-current">star</span>
+                                <span class="text-xs text-gray-400">4.9 (340)</span>
+                            </div>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">35.000đ</span>
+                                <button class="add-to-cart-btn bg-[#483623] hover:bg-primary text-white p-2 rounded-lg transition-colors" data-product-id="P007" data-product-name="Cà phê Sữa" data-price="35000">
+                                    <span class="material-symbols-outlined text-[20px]">add</span>
+                                </button>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="bg-surface-dark rounded-xl overflow-hidden group hover:ring-2 hover:ring-primary/50 transition-all duration-300 flex flex-col product-item" data-category="tea">
+                        <div class="aspect-square bg-cover bg-center relative overflow-hidden" data-alt="Iced lemon tea" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCXp-0WahkqvBe2lhHjsGxswBB8SMYdmj0IdqezK1noz3LAIALBgjrJH0IsLUnfWpuZrfsX0JO75DBIGmmFNvQFArfcfUoFeqwUu-bMiBk6XoVas4HEET-b3WjX_miR3ZGDgLMzd1oiQWc2s4pwyncatVO10AcNL707ZOLXo2nQy6jvL8zhIkqo80RyJwut6B6r8t_60QZeoPD9ZYvRl3tsgpO_tl0NvJzdqE7TEk1Qyl711IBm10GHSkRgdlqYB5WW4tkPre26L8xr");'>
+                            <button class="absolute top-3 right-3 bg-black/40 backdrop-blur-sm p-2 rounded-full text-white hover:bg-primary transition-colors opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 duration-300">
+                                <span class="material-symbols-outlined text-[20px]">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-4 flex flex-col flex-grow">
+                            <h4 class="text-white font-semibold text-base mb-1 truncate">Trà Chanh Tươi</h4>
+                            <div class="flex items-center gap-1 mb-3">
+                                <span class="material-symbols-outlined text-yellow-400 text-[14px] fill-current">star</span>
+                                <span class="text-xs text-gray-400">4.5 (112)</span>
+                            </div>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">40.000đ</span>
+                                <button class="add-to-cart-btn bg-[#483623] hover:bg-primary text-white p-2 rounded-lg transition-colors" data-product-id="P008" data-product-name="Trà Chanh Tươi" data-price="40000">
+                                    <span class="material-symbols-outlined text-[20px]">add</span>
+                                </button>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="bg-surface-dark rounded-xl overflow-hidden group hover:ring-2 hover:ring-primary/50 transition-all duration-300 flex flex-col product-item" data-category="snack">
+                        <div class="aspect-square bg-cover bg-center relative overflow-hidden" data-alt="Club sandwich on a plate" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAGcKwoJFhSGS-mWtl04jXgJU5KfWTiS9zQLe_8jYl336VboRFd3FRa838bDD72j0aLofB6aLT0ORs_KNINoWjAwgn9N1Uk0uanzKqXRZ9HY-ExOynA_pM1xzfNR2h0908CdUCJApCXqv-fPCZ6Wd63sfM1NhP8n1hfU5hEOhFKGlj2JT_MbayAUq0oQACl-clPnjbmKXRiPo_6EShHXdZ6xqagizntoUySPvvv0_r6-ZErwatz8mZkCmUNr0AtVaelhKjWDnOq8UMy");'>
+                            <button class="absolute top-3 right-3 bg-black/40 backdrop-blur-sm p-2 rounded-full text-white hover:bg-primary transition-colors opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 duration-300">
+                                <span class="material-symbols-outlined text-[20px]">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-4 flex flex-col flex-grow">
+                            <h4 class="text-white font-semibold text-base mb-1 truncate">Sandwich Kẹp</h4>
+                            <div class="flex items-center gap-1 mb-3">
+                                <span class="material-symbols-outlined text-yellow-400 text-[14px] fill-current">star</span>
+                                <span class="text-xs text-gray-400">4.7 (54)</span>
+                            </div>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">45.000đ</span>
+                                <button class="add-to-cart-btn bg-[#483623] hover:bg-primary text-white p-2 rounded-lg transition-colors" data-product-id="P009" data-product-name="Sandwich Kẹp" data-price="45000">
+                                    <span class="material-symbols-outlined text-[20px]">add</span>
+                                </button>
+                            </div>
+                        </div>
+                    </a>
+                    <a href="#" class="bg-surface-dark rounded-xl overflow-hidden group hover:ring-2 hover:ring-primary/50 transition-all duration-300 flex flex-col product-item" data-category="tea">
+                        <div class="aspect-square bg-cover bg-center relative overflow-hidden" data-alt="Mojito cocktail with lime" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB2JlOIMOFvUeZcLwsRba935fXdjMzC4kHwDYVq8yy6MY6ms-Fd4Yiu01hamUM0EAsHLnGEN8-DWQMYL8AAFOB0BwrRdkg7DlO154uKoC-7VtK813_NqQG44d_J904ZH-2osvMVBAcglCGLrfCp6_guRw5F1dtGogVwVdCw8u95OCO83nnuwoKOcxHt73SHXZGcYGf9QqiHQgoedDWOjqPf0Rt9VpgGpyA4XJVBsE0jvZhEwmRdYZY9Yqtud8VQAgxuYbDHeoMWe_GH");'>
+                            <div class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold px-2 py-1 rounded">NEW</div>
+                            <button class="absolute top-3 right-3 bg-black/40 backdrop-blur-sm p-2 rounded-full text-white hover:bg-primary transition-colors opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 duration-300">
+                                <span class="material-symbols-outlined text-[20px]">favorite</span>
+                            </button>
+                        </div>
+                        <div class="p-4 flex flex-col flex-grow">
+                            <h4 class="text-white font-semibold text-base mb-1 truncate">Mojito Bạc Hà</h4>
+                            <div class="flex items-center gap-1 mb-3">
+                                <span class="material-symbols-outlined text-yellow-400 text-[14px] fill-current">star</span>
+                                <span class="text-xs text-gray-400">4.8 (67)</span>
+                            </div>
+                            <div class="mt-auto flex items-center justify-between">
+                                <span class="text-primary font-bold text-lg">55.000đ</span>
+                                <button class="add-to-cart-btn bg-[#483623] hover:bg-primary text-white p-2 rounded-lg transition-colors" data-product-id="P010" data-product-name="Mojito Bạc Hà" data-price="55000">
+                                    <span class="material-symbols-outlined text-[20px]">add</span>
+                                </button>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="flex justify-center mt-10">
+                    <button class="border border-surface-dark bg-transparent hover:bg-surface-dark text-white px-8 py-3 rounded-xl font-medium transition-all flex items-center gap-2">
+                        Xem thêm thực đơn
+                        <span class="material-symbols-outlined">expand_more</span>
+                    </button>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer class="bg-surface-dark mt-auto border-t border-white/5">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 lg:col-span-1">
+                    <div class="flex items-center gap-2 mb-4 text-white">
+                        <span class="material-symbols-outlined text-3xl text-primary">local_cafe</span>
+                        <h2 class="text-2xl font-bold">Cafe Night</h2>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Nơi hương vị cà phê thăng hoa cùng không gian ấm cúng. Trải nghiệm ẩm thực đêm độc đáo ngay tại trung tâm thành phố.
+                    </p>
+                    <div class="flex gap-4">
+                        <a class="w-10 h-10 rounded-full bg-background-dark flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all" href="#">
+                            <span class="font-bold text-xs">FB</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-full bg-background-dark flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all" href="#">
+                            <span class="font-bold text-xs">IG</span>
+                        </a>
+                        <a class="w-10 h-10 rounded-full bg-background-dark flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all" href="#">
+                            <span class="font-bold text-xs">TT</span>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4">Về chúng tôi</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a class="hover:text-primary transition-colors" href="#">Câu chuyện thương hiệu</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Cơ hội nghề nghiệp</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Tin tức & Sự kiện</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Liên hệ hợp tác</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4">Hỗ trợ khách hàng</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li><a class="hover:text-primary transition-colors" href="#">Trung tâm trợ giúp</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Chính sách giao hàng</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Chính sách đổi trả</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Phương thức thanh toán</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4">Liên hệ</h3>
+                    <ul class="space-y-4 text-sm text-gray-400">
+                        <li class="flex items-start gap-3">
+                            <span class="material-symbols-outlined text-primary mt-0.5">location_on</span>
+                            <span>123 Đường Cà Phê, Quận 1, TP. Hồ Chí Minh</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">call</span>
+                            <span>1900 123 456</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="material-symbols-outlined text-primary">mail</span>
+                            <span>hello@cafenight.vn</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+                <p>© 2024 Cafe Night. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a class="hover:text-white transition-colors" href="#">Điều khoản sử dụng</a>
+                    <a class="hover:text-white transition-colors" href="#">Chính sách bảo mật</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="trangchu.js"></script>
+</body>
+
+</html>

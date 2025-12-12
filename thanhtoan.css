@@ -1,0 +1,23 @@
+/* assets/css/checkout.css */
+
+/* Custom scrollbar for better aesthetics on dark mode */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #221a11; /* background-dark */
+}
+::-webkit-scrollbar-thumb {
+    background: #674d32; /* border-color */
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #ee8c2b; /* primary color */
+}
+
+/* Hide number input spinners */
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+    -webkit-appearance: none; 
+    margin: 0; 
+}

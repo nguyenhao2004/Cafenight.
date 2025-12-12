@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html class="dark" lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Giỏ hàng - Cafe Night</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&family=Noto+Sans:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee8c2b",
+                        "background-light": "#f8f7f6",
+                        "background-dark": "#221910",
+                        "card-dark": "#2C2219",
+                        "border-dark": "#483623",
+                        "text-secondary": "#c9ad92"
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <link href="giohang.css" rel="stylesheet" />
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-white overflow-x-hidden min-h-screen flex flex-col">
+    <header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-border-dark bg-background-dark/95 backdrop-blur-md px-4 sm:px-10 py-3 shadow-md">
+        <div class="flex items-center gap-4 text-white">
+            <div class="size-8 text-primary">
+                <a href="index.html"><span class="material-symbols-outlined text-[32px]">local_cafe</span></a>
+            </div>
+            <a href="index.html"><h2 class="text-white text-xl font-bold leading-tight tracking-tight">Cafe Night</h2></a>
+        </div>
+        <div class="flex items-center gap-4">
+            <button class="flex items-center justify-center rounded-xl h-10 w-10 bg-card-dark hover:bg-border-dark text-white transition-colors">
+            <span class="material-symbols-outlined">search</span>
+        </button>
+            <a href="#" class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 bg-primary hover:bg-primary/90 text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-4 transition-colors">
+            <span class="material-symbols-outlined text-[20px]">person</span>
+            <span class="hidden sm:inline">Tài khoản</span>
+        </a>
+        </div>
+    </header>
+    <main class="layout-container flex grow flex-col w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="flex flex-wrap gap-2 mb-8">
+            <a class="text-text-secondary hover:text-primary transition-colors text-base font-medium leading-normal flex items-center gap-1" href="index.html">
+                <span class="material-symbols-outlined text-[18px]">home</span> Trang chủ
+            </a>
+            <span class="text-text-secondary text-base font-medium leading-normal">/</span>
+            <span class="text-white text-base font-medium leading-normal">Giỏ hàng</span>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            <div class="lg:col-span-8 flex flex-col gap-6">
+                <div class="flex flex-wrap justify-between items-end gap-3 pb-4 border-b border-border-dark">
+                    <p class="text-white text-3xl md:text-4xl font-black leading-tight tracking-[-0.033em]">Giỏ hàng của bạn <span class="text-2xl font-medium text-text-secondary ml-2" id="total-items-count">(0 món)</span></p>
+                </div>
+                
+                <div id="cart-item-list" class="flex flex-col gap-6">
+                    <div id="empty-cart-message" class="bg-card-dark rounded-xl p-8 text-center text-text-secondary text-lg font-medium">
+                        Giỏ hàng của bạn hiện đang trống.
+                    </div>
+                </div>
+
+                </div>
+            <div class="lg:col-span-4 lg:sticky lg:top-24">
+                <div class="bg-card-dark rounded-xl p-6 border border-border-dark shadow-xl">
+                    <h3 class="text-white text-xl font-bold mb-6">Tổng đơn hàng</h3>
+                    <div class="flex flex-col gap-4 mb-6 border-b border-border-dark pb-6">
+                        <div class="flex justify-between items-center text-text-secondary">
+                            <span>Tạm tính</span>
+                            <span class="font-medium text-white" id="subtotal-amount">0đ</span>
+                        </div>
+                        <div class="flex justify-between items-center text-text-secondary">
+                            <span>Phí vận chuyển</span>
+                            <span class="font-medium text-white" id="shipping-fee-display">15.000đ</span>
+                        </div>
+                        <div class="flex justify-between items-center text-text-secondary">
+                            <span>Giảm giá</span>
+                            <span class="font-medium text-green-400" id="discount-amount">-0đ</span>
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <label class="text-sm font-medium text-text-secondary mb-2 block">Mã ưu đãi</label>
+                        <div class="flex gap-2">
+                            <div class="relative flex-1">
+                                <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                    <span class="material-symbols-outlined text-text-secondary text-[20px]">sell</span>
+                                </div>
+                                <input class="w-full bg-background-dark border border-border-dark rounded-lg py-2.5 pl-10 pr-3 text-white placeholder-text-secondary/50 focus:ring-1 focus:ring-primary focus:border-primary text-sm" placeholder="Nhập mã" type="text" id="coupon-input" />
+                            </div>
+                            <button class="px-4 py-2 bg-border-dark hover:bg-white/10 text-white rounded-lg font-medium text-sm transition-colors" id="apply-coupon-btn">
+                            Áp dụng
+                        </button>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-end mb-8">
+                        <span class="text-text-secondary font-medium">Tổng cộng</span>
+                        <div class="text-right">
+                            <p class="text-3xl font-black text-primary leading-none" id="final-total-amount">15.000đ</p>
+                            <p class="text-xs text-text-secondary mt-1">(Đã bao gồm VAT)</p>
+                        </div>
+                    </div>
+                    <a href="thanhtoan.html" class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2 transition-all hover:scale-[1.02]" id="checkout-btn">
+                    Tiếp tục thanh toán
+                    <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+                </a>
+                    <a href=".html" class="w-full mt-3 text-text-secondary hover:text-white text-sm font-medium py-2 flex items-center justify-center gap-1 transition-colors">
+                    Tiếp tục mua sắm
+                </a>
+                </div>
+                <div class="mt-6 flex justify-center gap-4 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                    <div class="h-6 w-10 bg-white/10 rounded"></div>
+                    <div class="h-6 w-10 bg-white/10 rounded"></div>
+                    <div class="h-6 w-10 bg-white/10 rounded"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="giohang.js"></script>
+</body>
+
+</html>
